@@ -6,6 +6,12 @@ work across real-world codebases.
 ### Now
 - **[repobento](https://github.com/goodspb/repobento)**: bundle local git repos into
   shareable workspaces for Claude Code, Codex and Gemini CLI, with parallel tasks on git worktrees.
+- **[Coffee Recite](https://coffeerecite.com)**: a macOS menu bar app that turns work breaks
+  into vocabulary flashcard sessions.
+- **GoThere**: an AI travel app that suggests destinations from your photos.
+- **stalk** ([iOS](https://apps.apple.com/us/app/stalk/id6474547945) ·
+  [Android](https://play.google.com/store/apps/details?id=com.goodspb.stalk)):
+  end-to-end encrypted messages over any chat app.
 
 ### Earlier open source
 - **[pdlib](https://github.com/goodspb/pdlib)**: PHP extension for Dlib (face detection & recognition)
