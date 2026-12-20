@@ -22,6 +22,6 @@ work across real-world codebases.
 - **[reedis](https://github.com/goodspb/reedis)**: Redis GUI for Python users
 
 ### Stack
-Go · TypeScript · Python · Java · PHP · PostgreSQL · Redis · Kafka · AWS
+Java · Go · TypeScript · Python · PHP · PostgreSQL · Redis · Kafka · AWS
 
 📝 [goodspb.com](https://goodspb.com)
