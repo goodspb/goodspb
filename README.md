@@ -1,11 +1,10 @@
 # Hi, I'm Malvin 👋
 
-Software engineer. These days I build tools that help coding agents
-work across real-world codebases.
+Software engineer. These days I build agentic tools.
 
 ### Now
-- **[piji](https://github.com/goodspb/piji)**: a terminal coding agent and the Java libraries
-  it is built from, modeled on Pi. Ships as a single native binary (GraalVM): `brew install goodspb/tap/piji`.
+- **[piji](https://github.com/goodspb/piji)**: a library-first agent toolkit in Java, modeled on Pi,
+  with a terminal coding agent built on it. Ships as a single native binary (GraalVM): `brew install goodspb/tap/piji`.
 - **[repobento](https://github.com/goodspb/repobento)**: bundle local git repos into
   shareable workspaces for Claude Code, Codex and Gemini CLI, with parallel tasks on git worktrees.
 - **[Coffee Recite](https://coffeerecite.com)**: a macOS menu bar app that turns work breaks
