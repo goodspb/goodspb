@@ -9,7 +9,7 @@ Software engineer. These days I build agentic tools.
   shareable workspaces for Claude Code, Codex and Gemini CLI, with parallel tasks on git worktrees.
 - **[Coffee Recite](https://coffeerecite.com)**: a macOS menu bar app that turns work breaks
   into vocabulary flashcard sessions.
-- **GoThere**: an AI travel app that suggests destinations from your photos.
+- **[Picovoy](https://picovoy.com)**: an AI travel app that turns any photo into a day-by-day itinerary.
 - **stalk** ([iOS](https://apps.apple.com/us/app/stalk/id6474547945) ·
   [Android](https://play.google.com/store/apps/details?id=com.goodspb.stalk)):
   end-to-end encrypted messages over any chat app.
@@ -21,6 +21,19 @@ Software engineer. These days I build agentic tools.
 - **[reedis](https://github.com/goodspb/reedis)**: Redis GUI for Python users
 
 ### Stack
-Java · Go · TypeScript · Python · PHP · MySQL · PostgreSQL · Redis · Kafka · AWS
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square)
+
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square)
+![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/-Codex-000000?style=flat-square)
 
 📝 [goodspb.com](https://goodspb.com)
