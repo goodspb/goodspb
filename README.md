@@ -15,10 +15,10 @@ Software engineer. These days I build agentic tools.
   end-to-end encrypted messages over any chat app.
 
 ### Earlier open source
+- **[reedis](https://github.com/goodspb/reedis)**: Redis GUI for Python users
 - **[pdlib](https://github.com/goodspb/pdlib)**: PHP extension for Dlib (face detection & recognition)
 - **[laravel-user-center](https://github.com/goodspb/laravel-user-center)**: user center with OAuth 2.0 on Laravel
 - **[poker-algorithm](https://github.com/goodspb/poker-algorithm)**: poker hand algorithms in PHP
-- **[reedis](https://github.com/goodspb/reedis)**: Redis GUI for Python users
 
 ### Stack
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
