@@ -2,6 +2,8 @@
 
 Software engineer. These days I build agentic tools.
 
+🏠 Homepage: [goodspb.com](https://goodspb.com) · 📝 Blog: [blog.goodspb.com](https://blog.goodspb.com)
+
 ### Now
 - **[piji](https://github.com/goodspb/piji)**: a library-first agent toolkit in Java, modeled on Pi,
   with a terminal coding agent built on it. Ships as a single native binary (GraalVM): `brew install goodspb/tap/piji`.
@@ -37,5 +39,3 @@ Software engineer. These days I build agentic tools.
 ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/-Codex-000000?style=flat-square)
-
-📝 [goodspb.com](https://goodspb.com)
